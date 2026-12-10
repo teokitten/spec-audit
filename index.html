@@ -485,9 +485,19 @@
     color: var(--text-secondary);
   }
 
+  /* Same bordered-bubble treatment as .diff-config-note, but non-italic with
+     solid (not accent-colored) text – same border/radius/padding/background
+     language as every other diff-view notice, while still reading as a
+     harder stop (a file that couldn't be used at all) rather than a
+     cautionary note about a file that loaded but may be misleading. */
   .diff-error {
-    font-size: 13px;
-    color: var(--accent);
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+    background: rgba(249, 115, 22, 0.08);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: 12px 16px;
     margin: 14px 0 0;
   }
   .diff-error[hidden] { display: none; }
